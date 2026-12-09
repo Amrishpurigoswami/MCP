@@ -1,2 +1,0 @@
-# MCP
-Traditional MCPs Server
